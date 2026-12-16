@@ -1,0 +1,6 @@
+.serena/
+.browser-validation-*.html
+*.log
+node_modules/
+
+.validation/
